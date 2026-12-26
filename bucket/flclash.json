@@ -93,10 +93,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/concord-net/FlClash/releases/download/v$version/FlClash-$version-windows-amd64.zip"
+                "url": "https://github.com/concord-net/FlClash/releases/download/v$version/FlClash-$version-windows-amd64-portable.zip"
             },
             "arm64": {
-                "url": "https://github.com/concord-net/FlClash/releases/download/v$version/FlClash-$version-windows-arm64.zip"
+                "url": "https://github.com/concord-net/FlClash/releases/download/v$version/FlClash-$version-windows-arm64-portable.zip"
             }
         },
         "hash": {
